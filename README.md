@@ -16,8 +16,3 @@ python app.py
 
 
 Главная страница (http://127.0.0.1:5000)
-
-Структура
-├── app.py                # Flask + генератор расписания
-├── data/school_data.json # Учителя, классы, предметы, настройки
-└── templates/            # base, index, timetable, help
